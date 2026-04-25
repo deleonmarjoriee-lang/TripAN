@@ -9,11 +9,12 @@ public class Trip {
 	private String descripcion;
 	private double costo;
 	private int calificacion;
-	private String imagen;
+	private String imagen = "no-image.png";
 	private String detalles;
 	private boolean activo;
 	private Date fecha;
 	private Integer idCategoria;
+	private Integer destacado;
 	
 	
 	public Integer getId() {
@@ -77,7 +78,13 @@ public class Trip {
 		this.idCategoria = idCategoria;
 	}
 	
-	
+	public Integer getDestacado() {
+	    return destacado;
+	}
+
+	public void setDestacado(Integer destacado) {
+	    this.destacado = destacado;
+	}
 	
 
 }
